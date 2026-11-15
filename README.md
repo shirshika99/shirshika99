@@ -1,82 +1,113 @@
 # Hi, I'm Shirshika 👋
 
-### Aspiring Data Analyst | SQL | Python | Power BI | Excel
+### Aspiring Data Analyst | Excel | SQL | Power BI
 
-I’m building my career in **Data Analytics and Business Intelligence**, with a focus on transforming raw data into meaningful insights that support business decisions.
+I'm a BBA graduate building my career in **Data Analytics and Business Intelligence**. I enjoy working with data, identifying patterns, creating dashboards, and transforming raw information into meaningful business insights.
 
-🎓 BBA Graduate
-📊 Interested in Data Analytics, Business Intelligence & Data Visualization
-🔎 Currently building end-to-end analytics projects
-🚀 Open to Data Analyst and Business Analyst opportunities
+🎓 BBA Graduate  
+📊 Interested in Data Analytics & Business Intelligence  
+💻 Building practical projects using Excel, SQL and Power BI  
+📈 Developing analytical, visualization and problem-solving skills  
+🚀 Open to Data Analyst, Business Analyst and MIS Analyst opportunities
 
 ---
 
 ## 🛠️ Technical Skills
 
 **Data Analysis**
-
-* Excel
-* SQL / MySQL
-* Python
-* Pandas
-* Exploratory Data Analysis
+- Microsoft Excel
+- Data Cleaning
+- Data Analysis
+- Exploratory Data Analysis
+- Statistical Analysis
+- Regression Analysis
 
 **Business Intelligence**
+- Microsoft Power BI
+- DAX
+- Data Modeling
+- Dashboard Development
+- Data Visualization
+- Business Reporting
 
-* Power BI
-* DAX
-* Data Modeling
-* Data Visualization
+**SQL & Database**
+- SQL
+- MySQL
+- MySQL Workbench
+- Data Querying
+- Aggregations and Joins
 
 **Tools**
-
-* Git
-* GitHub
-* MySQL Workbench
-* Jupyter Notebook
+- Git & GitHub
+- Jupyter Notebook
+- Microsoft Office
 
 ---
 
-## 📌 Featured Project
+## 📌 Featured Data Analytics Projects
 
-### 🛒 E-Commerce Sales & Customer Analytics
+### 1. Startup Profit Analysis – Regression
 
-**End-to-End Data Analytics Project**
+**PRDA-01 | Data Analytics Capstone**
 
-An end-to-end analysis of e-commerce sales, customer behavior, product performance, payments, reviews and delivery operations.
+Analysed startup profitability by examining R&D spending, administration costs, marketing expenditure and state-wise performance. Developed a regression model to understand the relationship between business investments and profit.
 
-**Tech Stack:** Python • Pandas • MySQL • SQL • Power BI • DAX • Git
+**Tech Stack:** Python • Regression Analysis • Power BI
 
-🔨 Currently building this project step-by-step, from raw data cleaning to business insights and interactive dashboards.
+🔗 [View Project on GitHub](https://github.com/shirshika99/PRDA-01-Startup-Profit-Analysis)
+
+---
+
+### 2. Customer Satisfaction (CSAT) Analytics
+
+**PRDA-02 | Power BI Capstone**
+
+Developed a two-page interactive dashboard analysing 32,941 customer-support records. Explored CSAT scores, contact reasons, communication channels, geographical distribution and response-time categories.
+
+**Tech Stack:** SQL • Power BI • DAX • Data Visualization
+
+🔗 [View Project on GitHub](https://github.com/shirshika99/PRDA-02-CSAT-Analytics)
+
+---
+
+### 3. Medical Data History – SQL Analysis
+
+**SQL Capstone Project**
+
+Performed healthcare data analysis using MySQL. Worked with patient, admission and doctor records to answer analytical questions using SQL queries, filtering, aggregation, joins and data analysis techniques.
+
+**Tech Stack:** MySQL • SQL • MySQL Workbench
+
+🔗 [View Project on GitHub](https://github.com/shirshika99/Medical-Data-History-SQL-Capstone)
 
 ---
 
 ## 📚 Currently Learning
 
-* Advanced SQL
-* Python for Data Analytics
-* Power BI & DAX
-* Data Modeling
-* Business Analytics
-* Big Data & PySpark
+- Advanced SQL
+- Python for Data Analytics
+- Pandas
+- Advanced Power BI & DAX
+- Data Modeling
+- Business Analytics
 
 ---
 
 ## 🏆 Certifications
 
-* Google Data Analytics Professional Certificate
+- Google Data Analytics Professional Certificate
 
 ---
 
 ## 🎯 Career Goal
 
-To start my career as a **Data Analyst** and use data-driven insights to solve real-world business problems.
+To begin my professional journey as a **Data Analyst**, apply my analytical skills to real-world business problems, and continuously grow in data analytics and business intelligence.
 
 ---
 
 ## 📫 Connect With Me
 
-💼 **LinkedIn:** www.linkedin.com/in/shirshika-kolipyaka-9983b537b
+💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/shirshika-kolipyaka-9983b537b)
 
 📧 **Email:** shirshikakolipyaka@gmail.com
 
