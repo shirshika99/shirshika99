@@ -1,139 +1,38 @@
-# Hi, I'm Shirshika 👋
+# Shirshika Kolipyaka
 
-### Aspiring Data Analyst | Excel | SQL | Power BI
+**Aspiring Data Analyst** | Hyderabad, Telangana, India
 
-I'm a BBA graduate building my career in **Data Analytics and Business Intelligence**. I enjoy working with data, identifying patterns, creating dashboards, and transforming raw information into meaningful business insights.
+I am a BBA graduate (Human Resource Management) building a career in data analytics and business intelligence. I work with SQL, Excel and Power BI. I check my figures against the source data and write down the limits of each analysis. I am looking for a first role as a Data Analyst, Business Analyst or MIS Analyst.
 
-🎓 BBA Graduate  
-📊 Interested in Data Analytics & Business Intelligence  
-💻 Building practical projects using Excel, SQL and Power BI  
-📈 Developing analytical, visualization and problem-solving skills  
-🚀 Open to Data Analyst, Business Analyst and MIS Analyst opportunities
+## Featured projects
 
----
+| Project | What I did | Tools |
+|---|---|---|
+| [Retail Market Analysis](https://github.com/shirshika99/CDACL006-Market-Analysis) | Answered 20 business questions on 1,048,575 orders from 63,100 customers. Built Excel reports, a three-page Power BI dashboard and a 22-slide presentation. Found and corrected a product-matching gap (333 product IDs missing from the supplied table). | MySQL, Excel, Power BI |
+| [Customer Satisfaction (CSAT) Analytics](https://github.com/shirshika99/PRDA-02-CSAT-Analytics) | Two-page Power BI dashboard on 32,941 support contacts. 62.7% of scores are zero and their meaning is undocumented, so I reported averages with and without zeros and flagged it. | SQL, Power BI, DAX |
+| [Startup Profit Analysis](https://github.com/shirshika99/PRDA-01-Startup-Profit-Analysis) | Regression on 50 startups. R&D spend has the strongest link to profit (correlation 0.97). Test R² is about 0.90. | Python, scikit-learn, statsmodels, Power BI |
+| [Medical Data History](https://github.com/shirshika99/Medical-Data-History-SQL-Capstone) | SQL analysis of 4,530 patients and 5,067 admissions, with the data-quality limits documented. | MySQL |
 
-## 🛠️ Technical Skills
+## Skills
 
-**Data Analysis**
-- Microsoft Excel
-- Data Cleaning
-- Data Analysis
-- Exploratory Data Analysis
-- Statistical Analysis
-- Regression Analysis
+| Area | Tools and methods |
+|---|---|
+| Business intelligence | Power BI, DAX, data modelling, dashboards, business reporting |
+| Excel | Pivot tables, XLOOKUP, data cleaning, KPI dashboards |
+| SQL | MySQL, MySQL Workbench, joins, aggregations, subqueries |
+| Analysis | Exploratory and statistical analysis, regression |
+| Tools | Python (pandas), Jupyter Notebook, Git and GitHub |
 
-**Business Intelligence**
-- Microsoft Power BI
-- DAX
-- Data Modeling
-- Dashboard Development
-- Data Visualization
-- Business Reporting
+## Certifications
 
-**SQL & Database**
-- SQL
-- MySQL
-- MySQL Workbench
-- Data Querying
-- Aggregations and Joins
+- Google Data Analytics Professional Certificate, Coursera
+- DataMites Certified Data Analyst (CDA) programme
 
-**Tools**
-- Git & GitHub
-- Jupyter Notebook
-- Microsoft Office
+## Currently learning
 
----
+Advanced SQL, Python for data analytics, advanced Power BI and DAX, data modelling.
 
-## 📌 Featured Data Analytics Projects
+## Contact
 
-### 1. Startup Profit Analysis – Regression
-
-**PRDA-01 | Data Analytics Capstone**
-
-Analysed startup profitability by examining R&D spending, administration costs, marketing expenditure and state-wise performance. Developed a regression model to understand the relationship between business investments and profit.
-
-**Tech Stack:** Python • Regression Analysis • Power BI
-
-🔗 [View Project on GitHub](https://github.com/shirshika99/PRDA-01-Startup-Profit-Analysis)
-
----
-
-### 2. Customer Satisfaction (CSAT) Analytics
-
-**PRDA-02 | Power BI Capstone**
-
-Developed a two-page interactive dashboard analysing 32,941 customer-support records. Explored CSAT scores, contact reasons, communication channels, geographical distribution and response-time categories.
-
-**Tech Stack:** SQL • Power BI • DAX • Data Visualization
-
-🔗 [View Project on GitHub](https://github.com/shirshika99/PRDA-02-CSAT-Analytics)
-
----
-
-### 3. Medical Data History – SQL Analysis
-
-**SQL Capstone Project**
-
-Performed healthcare data analysis using MySQL. Worked with patient, admission and doctor records to answer analytical questions using SQL queries, filtering, aggregation, joins and data analysis techniques.
-
-**Tech Stack:** MySQL • SQL • MySQL Workbench
-
-🔗 [View Project on GitHub](https://github.com/shirshika99/Medical-Data-History-SQL-Capstone)
-
----
-
-## 📊 Project 4: Market Analysis – Retail Analytics
-
-**Tools:** MySQL | Microsoft Excel | Power BI
-
-An end-to-end retail analytics project completed as part of the DataMites Data Analytics programme (CDACL006). Analysed online grocery purchasing behaviour using SQL, Excel and Power BI.
-
-**Key Highlights:**
-- Developed 20 SQL queries to answer business questions.
-- Prepared Excel reports covering customer, product and ordering trends.
-- Built a 3-page interactive Power BI dashboard.
-- Analysed product demand, customer purchasing patterns and reorder behaviour.
-- Identified 20,085 products with more than one reorder.
-
-**Key Findings:**
-- Analysed 63,100 unique customers.
-- Identified Banana as the most ordered product, with 14,136 orders.
-- Average basket size: 10.53 products.
-- Sunday recorded the highest order volume.
-
-🔗 **[View Project Repository](https://github.com/shirshika99/CDACL006-Market-Analysis)**
-
----
-
-## 📚 Currently Learning
-
-- Advanced SQL
-- Python for Data Analytics
-- Pandas
-- Advanced Power BI & DAX
-- Data Modeling
-- Business Analytics
-
----
-
-## 🏆 Certifications
-
-- Google Data Analytics Professional Certificate
-
----
-
-## 🎯 Career Goal
-
-To begin my professional journey as a **Data Analyst**, apply my analytical skills to real-world business problems, and continuously grow in data analytics and business intelligence.
-
----
-
-## 📫 Connect With Me
-
-💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/shirshika-kolipyaka-9983b537b)
-
-📧 **Email:** shirshikakolipyaka@gmail.com
-
----
-
-⭐ Thanks for visiting my profile!
+- Email: [shirshikakolipyaka@gmail.com](mailto:shirshikakolipyaka@gmail.com)
+- LinkedIn: [linkedin.com/in/shirshika-kolipyaka-9983b537b](https://www.linkedin.com/in/shirshika-kolipyaka-9983b537b)
