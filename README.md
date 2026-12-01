@@ -82,6 +82,29 @@ Performed healthcare data analysis using MySQL. Worked with patient, admission a
 
 ---
 
+## 📊 Project 4: Market Analysis – Retail Analytics
+
+**Tools:** MySQL | Microsoft Excel | Power BI
+
+An end-to-end retail analytics project completed as part of the DataMites Data Analytics programme (CDACL006). Analysed online grocery purchasing behaviour using SQL, Excel and Power BI.
+
+**Key Highlights:**
+- Developed 20 SQL queries to answer business questions.
+- Prepared Excel reports covering customer, product and ordering trends.
+- Built a 3-page interactive Power BI dashboard.
+- Analysed product demand, customer purchasing patterns and reorder behaviour.
+- Identified 20,085 products with more than one reorder.
+
+**Key Findings:**
+- Analysed 63,100 unique customers.
+- Identified Banana as the most ordered product, with 14,136 orders.
+- Average basket size: 10.53 products.
+- Sunday recorded the highest order volume.
+
+🔗 **[View Project Repository](https://github.com/shirshika99/CDACL006-Market-Analysis)**
+
+---
+
 ## 📚 Currently Learning
 
 - Advanced SQL
